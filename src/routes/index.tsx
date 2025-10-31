@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute } from '@tanstack/react-router';
 import {
   Route as RouteIcon,
   Server,
@@ -6,9 +6,9 @@ import {
   Sparkles,
   Waves,
   Zap,
-} from 'lucide-react'
+} from 'lucide-react';
 
-export const Route = createFileRoute('/')({ component: App })
+export const Route = createFileRoute('/')({ component: App });
 
 function App() {
   const features = [
@@ -48,7 +48,7 @@ function App() {
       description:
         'Built from the ground up for modern web applications. Deploy anywhere JavaScript runs.',
     },
-  ]
+  ];
 
   return (
     <div className="min-h-screen bg-linear-to-b from-slate-900 via-slate-800 to-slate-900">
@@ -61,7 +61,7 @@ function App() {
               alt="TanStack Logo"
               className="w-24 h-24 md:w-32 md:h-32"
             />
-            <h1 className="text-6xl md:text-7xl font-black text-white [letter-spacing:-0.08em]">
+            <h1 className="text-6xl md:text-7xl font-black text-white tracking-[-0.08em]">
               <span className="text-gray-300">TANSTACK</span>{' '}
               <span className="bg-linear-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
                 START
@@ -114,5 +114,5 @@ function App() {
         </div>
       </section>
     </div>
-  )
+  );
 }
